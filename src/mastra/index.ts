@@ -14,6 +14,9 @@ export const mastra = new Mastra({
     completenessScorer,
     translationScorer,
   },
+  server: {
+    port: 4115,
+  },
   logger: new PinoLogger({
     name: 'Mastra',
     level: 'info',
